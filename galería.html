@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg main-navbar" data-bs-theme="dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><img src="assets/img/F1.png" alt="F1" srcset=""
+          /></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="equipos.html">Equipos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Galería</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="gallery-slideshow-container">
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">1 / 7</div>
+          <img src="assets/img/verstappen-miami-race.avif" />
+        </div>
+
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">2 / 7</div>
+          <img src="assets/img/2053163352_16by9Centre.avif" />
+        </div>
+
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">3 / 7</div>
+          <img src="assets/img/2202231034.avif" />
+        </div>
+
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">4 / 7</div>
+          <img src="assets/img/2202490999.avif" />
+        </div>
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">5 / 7</div>
+          <img src="assets/img/2202491157.avif" />
+        </div>
+
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">6 / 7</div>
+          <img src="assets/img/2215660613.avif" />
+        </div>
+
+        <div class="gallery-slide gallery-slide-fade">
+          <div class="gallery-slide-number">7 / 7</div>
+          <img src="assets/img/2228326445.avif" />
+        </div>
+
+        <a class="gallery-nav-prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="gallery-nav-next" onclick="plusSlides(1)">&#10095;</a>
+      </div>
+
+      <div class="gallery-dots-container">
+        <span class="gallery-dot" onclick="currentSlide(1)"></span>
+        <span class="gallery-dot" onclick="currentSlide(2)"></span>
+        <span class="gallery-dot" onclick="currentSlide(3)"></span>
+        <span class="gallery-dot" onclick="currentSlide(4)"></span>
+        <span class="gallery-dot" onclick="currentSlide(5)"></span>
+        <span class="gallery-dot" onclick="currentSlide(6)"></span>
+        <span class="gallery-dot" onclick="currentSlide(7)"></span>
+      </div>
+    </main>
+    <footer class="footer">
+      <p><i class="bi bi-c-circle"></i>Página creada por Pablo Mayadot</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/galería.js"></script>
+  </body>
+</html>

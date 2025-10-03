@@ -1,0 +1,86 @@
+body {
+  background-color: #15151e;
+}
+
+/* Card mobile-first */
+.team-card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: transform 250ms ease, box-shadow 250ms ease;
+  box-sizing: border-box;
+  padding: 12px;
+  height: 370px;
+  overflow: hidden;
+  width: 90vw;
+}
+
+.team-card img {
+  height: 140px;
+  width: 400px;
+  object-fit: cover;
+}
+
+.teams-page main h1 {
+  text-align: center;
+  font-family: "Titillium Web", sans-serif;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.teams-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  margin: 20px 0;
+  gap: 15px;
+}
+
+.team-card-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Bandera */
+.team-card-content img {
+  height: 22px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.team-card-text {
+  padding: 2px 16px;
+  font-family: "Titillium Web", sans-serif;
+  color: white;
+  min-width: 0;
+}
+
+.team-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+@media (min-width: 450px) {
+  .team-card {
+    width: 45vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .team-card {
+    width: 25vw;
+  }
+}
+
+@media (min-width: 1000px) {
+  .team-card {
+    width: 16.66vw;
+  }
+}
